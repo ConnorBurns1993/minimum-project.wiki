@@ -19,7 +19,7 @@ https://minimum-project.herokuapp.com/
 
 # 4. Comments/Votes
 
-* Users can create and post comments/votes to an article, unless it is their own.
-* Users can view other users comments/votes as well as their own comments/votes.
-* Users can edit their own comments/votes.
-* Users can delete their own comments/votes.
+* Users can create and post comments to an article, unless it is their own.
+* Users can view other users comments as well as their own comments/votes.
+* Users can edit their own comments.
+* Users can delete their own comments.
